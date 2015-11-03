@@ -1,7 +1,7 @@
 ### Objetivo de Negócio
 Melhorar o acesso ao acervo da biblioteca.
 
-### Stackholders
+### Stakeholders
 * Docente
 * Discente 
 * Pesquisador
