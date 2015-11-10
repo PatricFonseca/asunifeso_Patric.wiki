@@ -1,4 +1,4 @@
-### Manutenibilidade
+### Manutenibilidade ###
 
 ## Fonte do estimulo:   desenvolvedor
 ## Estímulo:  modificações em diferentes partes do sistema provindas de solicitações de usuários
