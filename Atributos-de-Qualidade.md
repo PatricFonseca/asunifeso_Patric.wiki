@@ -1,11 +1,11 @@
 ### Manutenibilidade ###
 
-**Fonte do estimulo:** desenvolvedor
-**Estímulo**:  modificações em diferentes partes do sistema provindas de solicitações de usuários
-**Ambiente**:  desenvolvimento
-**Artefato**:  várias classes
-**Resposta**:  o desenvolvedor 
-**Medição da resposta**
+**Fonte do estimulo:** desenvolvedor  
+**Estímulo**:  modificações em diferentes partes do sistema provindas de solicitações de usuários  
+**Ambiente**:  desenvolvimento  
+**Artefato**:  várias classes  
+**Resposta**:  o desenvolvedor   
+**Medição da resposta**  
 
 
 ## Fonte de estímulo: Testes unitários feitos por “testadores” com a ferramenta Nunit.
