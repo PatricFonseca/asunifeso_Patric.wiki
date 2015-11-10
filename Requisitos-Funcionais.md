@@ -25,16 +25,16 @@ Para que eu possa [garantir que o funcionário realize os empréstimos]
 **Critérios de aceitação**  
 Critério 1: Para que um funcionário seja cadastrado é necessário que sejam informados: CPF e Nome.
 
-### Estória 4 - Realização do Empréstimo  
-Com um [Funcionário da biblioteca]  
-Eu preciso [realizar o empréstimo de um livro]
-Para que eu possa [garantir que os livros sejam emprestados]  
-**Critérios de aceitação**  
+### Estória 4 - Realização do Empréstimo   
+Com um [Funcionário da biblioteca]    
+Eu preciso [realizar o empréstimo de um livro]  
+Para que eu possa [garantir que os livros sejam emprestados]    
+**Critérios de aceitação**    
 Critério 1: Para que seja realizado o empréstimo é necessário que sejam informados: data de entrega, código do livro, matrícula do aluno e CPF do funcionário. 
 
 ### Estória 5 - Consulta ao acervo  
 Com um [Gestor da biblioteca, funcionário, Aluno]  
-Eu preciso [consultar o acervo de livros]
-Para que eu possa [verificar a disponibilidade de livros]  
+Eu preciso [consultar o acervo de livros]  
+Para que eu possa [verificar a disponibilidade de livros]    
 **Critérios de aceitação**  
 Critério 1: Para que seja realizada a consulta é necessário que sejam informado: código do livro ou nome do livro  
