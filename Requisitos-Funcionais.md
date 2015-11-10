@@ -15,10 +15,6 @@ Para que eu possa [garantir que os livros sejam emprestados]
 Critério 1: Para que um aluno seja cadastrado é necessário que sejam informados: código, nome e editora  
 
 ### Estória 3 - Cadastro de Funcionários  
-### Estória 4 - Realização do Empréstimo
-### Estória 5 - Consulta ao acervo
-
-### Estória 3 - Cadastro de Funcionários  
 Com um [Gestor da biblioteca]  
 Eu preciso [cadastrar um novo funcionário]  
 Para que eu possa [garantir que o funcionário realize os empréstimos]   
