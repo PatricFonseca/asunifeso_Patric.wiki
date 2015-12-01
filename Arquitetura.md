@@ -5,4 +5,4 @@
 ![](http://i.imgur.com/EhLccNt.png)  
 
 # Diagrama de Componentes
-http://i67.tinypic.com/3013aj5.png
+![](http://i67.tinypic.com/3013aj5.png)
